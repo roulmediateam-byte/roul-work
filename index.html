@@ -8,9 +8,16 @@
 <meta name="robots" content="noindex">
 <meta property="og:title" content="ROUL Media: work">
 <meta property="og:description" content="Photo and video for events, venues and real estate in Sydney.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roulmediateam-byte.github.io/roul-work/">
+<meta property="og:image" content="https://roulmediateam-byte.github.io/roul-work/media/share-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A bright living room, from ROUL Media's property film">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/inter-display-300.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="wrap top">
@@ -20,17 +27,17 @@
 <main>
   <section class="wrap first">
     <h1>Photo and video for events, venues and real estate in Sydney.</h1>
-    <figure class="mark film">
+    <div id="property"><figure class="mark film">
       <video playsinline preload="none" poster="media/property-film-poster.jpg" aria-label="Drone and interior film of a property">
         <source src="media/property-film-720.mp4" type="video/mp4" media="(max-width: 700px)">
         <source src="media/property-film-1080.mp4" type="video/mp4">
       </video>
       <button class="bar" type="button" data-title="the property film"><span class="fill"></span><span class="say">Play the property film</span><span class="time">0:49</span></button>
-    </figure>
+    </figure></div>
     <div class="words"><h2><b>Real estate</b> film</h2>
     <p>Over the roofs, down to the street, then inside, room by room.</p></div>
   </section>
-  <section class="wrap">
+  <section class="wrap" id="rooms">
     <div class="words"><h2><b>Carlingford</b> guest house</h2>
     <p>Interiors for a two-bedroom short stay.</p></div>
     <div class="grid">
@@ -42,7 +49,7 @@
     </div>
   </section>
   <div class="night">
-  <section class="wrap">
+  <section class="wrap" id="nightlife">
     <div class="words"><h2><b>LIV</b> club night</h2>
     <p>LIV x Dream x Hennessy with Yue, Saturday 20 June 2026.</p></div>
     <div class="grid">
@@ -53,7 +60,7 @@
       <a class="shot half" href="media/club-11-dj-2200.webp"><img src="media/club-11-dj-800.webp" srcset="media/club-11-dj-800.webp 800w, media/club-11-dj-1600.webp 1600w" sizes="(max-width: 700px) 94vw, 47vw" width="1600" height="1067" loading="lazy" decoding="async" alt="DJ smiling and pointing up behind the decks"></a>
     </div>
   </section>
-  <section class="wrap">
+  <section class="wrap" id="food">
     <div class="words"><h2><b>Il Palio</b> restaurant ad</h2>
     <p>A 37-second film, and stills of the plates.</p></div>
     <figure class="mark film">
