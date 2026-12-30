@@ -6,6 +6,8 @@ for (const film of document.querySelectorAll('.film')) {
   const toggle = () => {
     if (!video.paused) return video.pause();
     video.controls = true;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    video.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
     video.play().catch(() => { say.textContent = 'This film did not load. Try again'; });
   };
   bar.addEventListener('click', toggle);
