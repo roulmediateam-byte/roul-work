@@ -43,6 +43,12 @@ a.bar:hover .say,button.bar:hover .say{text-decoration:underline;text-decoration
 .full{grid-column:1/-1}
 .big{grid-column:1/span 4;grid-row:span 2;aspect-ratio:auto}
 .rev{grid-column:3/span 4}
+.third{aspect-ratio:2/3}
+.tower{grid-row:span 2;aspect-ratio:auto}
+.people{grid-template-columns:repeat(4,1fr)}
+.people .tall{grid-column:span 1;aspect-ratio:2/3}
+.people .feature{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.people .pair{grid-column:span 2;aspect-ratio:2/3}
 
 .end{display:grid;gap:14px;justify-items:start;padding-bottom:clamp(40px,6vw,88px)}
 .mail{font-size:clamp(28px,6.4vw,96px);font-weight:800;letter-spacing:-.035em;line-height:1.05}
@@ -63,5 +69,10 @@ dialog img{width:100%;height:100%;object-fit:scale-down}
   .grid{grid-template-columns:repeat(2,1fr)}
   .shot{grid-column:span 1}
   .half,.full,.big,.rev{grid-column:1/-1;grid-row:auto;aspect-ratio:3/2}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .people .feature{aspect-ratio:2/3;grid-row:auto}
+  .people .pair{grid-column:span 1}
+  .tower{grid-row:auto;aspect-ratio:2/3}
+  .alone{grid-column:1/-1}
 }
 @media (prefers-reduced-motion:reduce){.first .bar{animation:none}}
